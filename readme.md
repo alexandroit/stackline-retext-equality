@@ -10,7 +10,7 @@
 
 **[Documentation](https://alexandro.net/docs/vanilla/retext-equality/)** | **[npm](https://www.npmjs.com/package/@stackline/retext-equality)** | **[Issues](https://github.com/alexandroit/stackline-retext-equality/issues)** | **[Repository](https://github.com/alexandroit/stackline-retext-equality)**
 
-**Current package version:** `1.0.2`
+**Current package version:** `1.0.3`
 
 ---
 
@@ -22,7 +22,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/retext-equality@1.0.2` |
+| Package | `@stackline/retext-equality@1.0.3` |
 | API target | `retext-equality@6.6.0` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
